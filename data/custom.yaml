@@ -1,0 +1,7 @@
+train: ../yolov7/train/images
+val: ../yolov7/val/images
+
+
+
+nc: 1  
+names: ['paletas']  
